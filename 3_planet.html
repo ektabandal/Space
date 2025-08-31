@@ -1,0 +1,261 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Planets Gallery</title>
+      <style>
+        body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+  }
+  
+  .menu-container {
+    position: fixed; /* Stick it to the top-right of the page */
+    top: 10px;
+    right: 10px;
+    display: inline-block;
+  }
+  
+  .dots {
+    cursor: pointer;
+    font-size: 24px;
+    user-select: none;
+  }
+  
+  .dropdown {
+    display: none;
+    position: absolute;
+    top: 30px;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    z-index: 1;
+    min-width: 120px;
+  }
+  
+  .dropdown a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .dropdown a:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .show {
+    display: block;
+  }
+        body {
+          font-family: Arial, sans-serif;
+          background :linear-gradient(to right, #0f2027, #203a43, #2c5364);
+          color: black;
+          text-align: center;
+          margin: 0;
+          padding: 0;
+        }
+        header {
+        background-color:black;
+        color: white;
+        text-align: center;
+        padding: 1em 0;
+        font-size: 1.5em;
+      }
+        h1 {
+        color: azure;
+          margin: 20px 0;
+          font-size: 2.5em;
+        }
+        h2 {
+        color: azure;
+      }
+        .section {
+          margin: 40px 0;
+        }
+        .gallery {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 20px;
+          padding: 20px;
+          justify-content: center;
+          max-width: 900px;
+          margin: 0 auto;
+        }
+        .b{
+          color: white;
+        }
+        footer{
+        background-color: #000;
+        padding-top: 0.8%;
+        padding-bottom: 0.8%;
+        }
+        .planet {
+          cursor: pointer;
+          text-align: center;
+          background: black;
+          padding: 15px;
+          border-radius: 10px;
+          transition: transform 0.3s, box-shadow 0.3s;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .planet:hover {
+          transform: scale(1.05);
+          box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+        .planet img {
+          width: 100%;
+          height: 180px;
+          object-fit: cover;
+          border: 3px solid black;
+        }
+        .planet-name {
+          font-size: 1.2em;
+          font-weight: bold;
+          margin-top: 10px;
+          color: white;
+        }
+      </style>
+      <script src="3_dot.js"></script>
+    </head>
+    <body>
+      
+      <Header>
+        <div class="menu-container">
+          <div class="dots" onclick="toggleDropdown()">⋮</div>
+          <div class="dropdown" id="dropdownMenu">
+            <a href="2_Intro.html">Introduction</a>
+            <a href="3_planet.html">Planets</a>
+            <a href="4_stars.html">Stars</a>
+            <a href="5_astronauts.html">Astronauts</a>
+            <a href="6_missions.html">Missions</a>
+            <a href="7_lifestyle.html">Lifestyle</a>
+            <a href="8_Alien.html">Aliens</a>
+            <a href="9_debries.html">Space Debries</a>
+            <a href="10_Feedback.html">Feedback</a>
+          </div>
+        </div><h3>Planets of the Solar System</h3></Header>
+      <!-- <h1>Planets of the Solar System</h1> -->
+
+      <div class="section">
+        <h2>Inner Planets</h2>
+        <div class="gallery">
+          <div class="planet" onclick="openPlanetPage('3.1_mercury')">
+            <img
+              src="https://cdn.mos.cms.futurecdn.net/w3kqDGBSTqVnNTpd5pajWm-1200-80.jpg"
+              alt="Mercury"
+            />
+            <div class="planet-name">Mercury</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.2_venus')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg"
+              alt="Venus"
+            />
+            <div class="planet-name">Venus</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.3_earth')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg"
+              alt="Earth"
+            />
+            <div class="planet-name">Earth</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.4_mars')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg"
+              alt="Mars"
+            />
+            <div class="planet-name">Mars</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Outer Planets</h2>
+        <div class="gallery">
+          <div class="planet" onclick="openPlanetPage('3.5_jupiter')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg"
+              alt="Jupiter"
+            />
+            <div class="planet-name">Jupiter</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.6_saturn')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg"
+              alt="Saturn"
+            />
+            <div class="planet-name">Saturn</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.7_uranus')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg"
+              alt="Uranus"
+            />
+            <div class="planet-name">Uranus</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.8_neptune')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg"
+              alt="Neptune"
+            />
+            <div class="planet-name">Neptune</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Dwarf Planets</h2>
+        <div class="gallery">
+          <div class="planet" onclick="openPlanetPage('3.9_pluto')">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Nh-pluto-in-true-color_2x_JPEG-edit-frame.jpg"
+              alt="Pluto"
+            />
+            <div class="planet-name">Pluto</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.10_ceres')">
+            <img
+              src="https://solarsystem.nasa.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa3dSIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--734a4ec775027919cf2bd5bdf3399b299e8d92cf/ceres_th.jpg?disposition=inline"
+              alt="Ceres"
+            />
+            <div class="planet-name">Ceres</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.11_eris')">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTaPJBJVyOHSkL0mAY-4N8gVnZNuGN3MmB0Q&s"
+              alt="Eris"
+            />
+            <div class="planet-name">Eris</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.12_Makemake')">
+            <img
+              src="https://solarsystem.nasa.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdGdRIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bafc1c2e2e76668d8d156de3505a8f7e472e790a/makemake_th.jpg?disposition=inline"
+              alt="Makemake"
+            />
+            <div class="planet-name">Makemake</div>
+          </div>
+          <div class="planet" onclick="openPlanetPage('3.13_Haumea')">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUlEPLrZ5zl2mwFKix5aUMIyQv_MCds6btRg&s"
+              alt="Haumea"
+            />
+            <div class="planet-name">Haumea</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="b">
+        &copy; 2025 Space Explorers 🚀
+      </footer>
+
+      <script>
+        function openPlanetPage(planetName) {
+          window.location.href = planetName + ".html";
+        }
+      </script>
+    </body>
+  </html>
